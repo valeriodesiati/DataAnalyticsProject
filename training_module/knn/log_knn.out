@@ -1,0 +1,29 @@
+Fitting 1 folds for each of 10 candidates, totalling 10 fits
+[CV 1/1] END classifier__metric=euclidean, classifier__n_neighbors=3, classifier__weights=distance;, score=0.998 total time= 2.8min
+[CV 1/1] END classifier__metric=euclidean, classifier__n_neighbors=11, classifier__weights=distance;, score=0.997 total time= 3.0min
+[CV 1/1] END classifier__metric=manhattan, classifier__n_neighbors=9, classifier__weights=distance;, score=0.998 total time= 3.1min
+[CV 1/1] END classifier__metric=euclidean, classifier__n_neighbors=7, classifier__weights=distance;, score=0.998 total time= 2.9min
+[CV 1/1] END classifier__metric=manhattan, classifier__n_neighbors=3, classifier__weights=distance;, score=0.999 total time= 2.9min
+[CV 1/1] END classifier__metric=manhattan, classifier__n_neighbors=11, classifier__weights=distance;, score=0.998 total time= 3.2min
+[CV 1/1] END classifier__metric=euclidean, classifier__n_neighbors=5, classifier__weights=distance;, score=0.998 total time= 3.0min
+[CV 1/1] END classifier__metric=manhattan, classifier__n_neighbors=5, classifier__weights=distance;, score=0.999 total time= 3.1min
+[CV 1/1] END classifier__metric=euclidean, classifier__n_neighbors=9, classifier__weights=distance;, score=0.998 total time= 3.0min
+[CV 1/1] END classifier__metric=manhattan, classifier__n_neighbors=7, classifier__weights=distance;, score=0.998 total time= 3.4min
+Best Parameters: {'classifier__metric': 'manhattan', 'classifier__n_neighbors': 3, 'classifier__weights': 'distance'}
+Accuracy: 0.9986710030145541
+Balanced Accuracy: 0.995350401017497
+F1-score: 0.9986747785431472
+Confusion Matrix:
+ [[ 2297     0     0     0     0     0     0     0     0     1]
+ [    0 27354     0     8     4     3     4     0     0     0]
+ [    0     0  8242     0     0     0     0     0     0     0]
+ [    0    11     0  1965     3     5     2     0     2     0]
+ [    0     1     0     1    86     0     0     0     0     0]
+ [    0     0     0     8     3  3082     2     1     0     3]
+ [    0     1     0     1     0     1  7787     0     0    12]
+ [    0     0     0     0     0     0     0   147     0     0]
+ [    0     1     2     8     1     4     0     0 32011     0]
+ [    0     0     0     1     0     2    27     0     0  9457]]
+Training Accuracy: 1.0, Test Accuracy: 0.9986710030145541, Gap: 0.0013289969854458628
+Training Balanced Accuracy: 1.0, Test Balanced Accuracy: 0.995350401017497, Gap: 0.004649598982502945
+Training F1-score: 1.0, Test F1-score: 0.9986747785431472, Gap: 0.0013252214568527654

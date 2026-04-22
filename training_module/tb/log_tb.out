@@ -1,0 +1,45 @@
+Number of hyperparameter combinations: 2
+Iteration 1/2
+Hyperparameters: num_epochs=50, batch_size=32, patience=7, n_d=64, n_independent=1, n_shared=1, n_steps=8, gamma=1.1, epsilon=1e-15, lr=0.001, pretraining_ratio=0.5, momentum=0.95
+Early stopping occurred at epoch 10 with best_epoch = 3 and best_val_0_unsup_loss_numpy = 0.5360299944877625
+Early stopping occurred at epoch 20 with best_epoch = 10 and best_val_1_accuracy = 0.99421
+Iteration 2/2
+Hyperparameters: num_epochs=50, batch_size=64, patience=7, n_d=64, n_independent=1, n_shared=1, n_steps=8, gamma=1.1, epsilon=1e-15, lr=0.001, pretraining_ratio=0.5, momentum=0.95
+Early stopping occurred at epoch 11 with best_epoch = 4 and best_val_0_unsup_loss_numpy = 0.3552199900150299
+Early stopping occurred at epoch 13 with best_epoch = 3 and best_val_1_accuracy = 0.99888
+Metriche sul Training Set (ricampionato):
+Accuracy: 0.9983148987206824
+Balanced Accuracy: 0.9983148987206822
+F1 Score (weighted): 0.9983146583378174
+Confusion Matrix (Train):
+ [[150080      0      0      0      0      0      0      0      0      0]
+ [     0 150010      0      0     31     16     23      0      0      0]
+ [     0     38 149997      1     29     11      0      0      4      0]
+ [     0      0      5 149964     41     70      0      0      0      0]
+ [     0   1680      0      0 148316     84      0      0      0      0]
+ [     0      9      0     35     36 149714     85    156     17     28]
+ [     0      0      0      0      0     13 149973      0      0     94]
+ [     0      0      0      0      0      0      0 150080      0      0]
+ [     0      0      2      0      0     15      0      0 150063      0]
+ [     0      0      0      0      0      2      4      0      0 150074]]
+
+Metriche sul Test Set:
+Accuracy: 0.9995137815906905
+Balanced Accuracy: 0.9981930212064384
+F1 Score (weighted): 0.9995179864771306
+ Confusion Matrix (Test):
+ [[ 2296     0     0     0     0     2     0     0     0     0]
+ [    0 27363     0     0     6     0     4     0     0     0]
+ [    0     1  8234     0     3     4     0     0     0     0]
+ [    0     0     0  1985     2     1     0     0     0     0]
+ [    0     0     0     1    87     0     0     0     0     0]
+ [    0     0     0     0     1  3095     1     0     0     2]
+ [    0     0     0     0     0     0  7793     0     0     9]
+ [    0     0     0     0     0     0     0   147     0     0]
+ [    0     0     0     0     0     4     0     0 32023     0]
+ [    0     0     0     0     0     0     4     0     0  9483]]
+
+Confronto Metriche Training (resampled) vs Test:
+Accuracy: 0.9983148987206824 (train) vs 0.9995137815906905 (test)
+Balanced Accuracy: 0.9983148987206822 (train) vs 0.9981930212064384 (test)
+F1 Score: 0.9983146583378174 (train) vs 0.9995179864771306 (test)

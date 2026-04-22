@@ -1,0 +1,341 @@
+Device: cuda
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Testing params: hidden_size=64, depth=1, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9983144246353323
+Testing params: hidden_size=64, depth=1, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9996542409508374
+Testing params: hidden_size=64, depth=1, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9981307401404647
+Testing params: hidden_size=64, depth=1, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9995353862776878
+Testing params: hidden_size=64, depth=1, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9964775796866558
+Testing params: hidden_size=64, depth=1, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9991247974068072
+Testing params: hidden_size=64, depth=2, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9947163695299838
+Testing params: hidden_size=64, depth=2, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999643435980551
+Testing params: hidden_size=64, depth=2, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9983036196650459
+Testing params: hidden_size=64, depth=2, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9995569962182604
+Testing params: hidden_size=64, depth=2, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9957212317666126
+Testing params: hidden_size=64, depth=2, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9992544570502431
+Testing params: hidden_size=64, depth=3, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9991464073473798
+Testing params: hidden_size=64, depth=3, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9996866558616964
+Testing params: hidden_size=64, depth=3, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.997882225823879
+Testing params: hidden_size=64, depth=3, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9994381415451108
+Testing params: hidden_size=64, depth=3, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9964019448946515
+Testing params: hidden_size=64, depth=3, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9989735278227985
+Testing params: hidden_size=128, depth=1, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.997687736358725
+Testing params: hidden_size=128, depth=1, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9997514856834143
+Testing params: hidden_size=128, depth=1, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9980659103187466
+Testing params: hidden_size=128, depth=1, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999740680713128
+Testing params: hidden_size=128, depth=1, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9989735278227985
+Testing params: hidden_size=128, depth=1, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9996866558616964
+Testing params: hidden_size=128, depth=2, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9973960021609941
+Testing params: hidden_size=128, depth=2, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999708265802269
+Testing params: hidden_size=128, depth=2, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9982820097244732
+Testing params: hidden_size=128, depth=2, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999740680713128
+Testing params: hidden_size=128, depth=2, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9985521339816316
+Testing params: hidden_size=128, depth=2, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9995461912479741
+Testing params: hidden_size=128, depth=3, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.997979470556456
+Testing params: hidden_size=128, depth=3, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999643435980551
+Testing params: hidden_size=128, depth=3, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9948028092922745
+Testing params: hidden_size=128, depth=3, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9997190707725554
+Testing params: hidden_size=128, depth=3, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9984981091301999
+Testing params: hidden_size=128, depth=3, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9995353862776878
+Testing params: hidden_size=256, depth=1, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9914748784440843
+Testing params: hidden_size=256, depth=1, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999805510534846
+Testing params: hidden_size=256, depth=1, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9987358184764992
+Testing params: hidden_size=256, depth=1, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9997298757428417
+Testing params: hidden_size=256, depth=1, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9989627228525122
+Testing params: hidden_size=256, depth=1, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9997839005942734
+Testing params: hidden_size=256, depth=2, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9962938951917882
+Testing params: hidden_size=256, depth=2, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9997622906537007
+Testing params: hidden_size=256, depth=2, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.6533441383036197
+Testing params: hidden_size=256, depth=2, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999708265802269
+Testing params: hidden_size=256, depth=2, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9976121015667206
+Testing params: hidden_size=256, depth=2, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9997514856834143
+Testing params: hidden_size=256, depth=3, drop=0.0, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.998465694219341
+Testing params: hidden_size=256, depth=3, drop=0.0, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.999708265802269
+Testing params: hidden_size=256, depth=3, drop=0.2, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.998271204754187
+Testing params: hidden_size=256, depth=3, drop=0.2, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9996974608319827
+Testing params: hidden_size=256, depth=3, drop=0.5, batch_norm=True
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.8306320907617504
+Testing params: hidden_size=256, depth=3, drop=0.5, batch_norm=False
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Numero di campioni per il training set: 431901
+Numero di campioni per il validation set: 92550
+Validation Accuracy: 0.9996974608319827
+Training Accuracy: 0.9999699005096075, Test Accuracy: 0.9997082689544143, Gap: 0.00026163155519320913
+Training Balanced Accuracy: 0.9995768074416563, Test Balanced Accuracy: 0.9981972451521551, Gap: 0.0013795622895012016
+Training F1-score: 0.999969910729968, Test F1-score: 0.999708333918671, Gap: 0.00026157681129701515
+Confusion Matrix: 
+ [[ 2297     0     0     0     0     1     0     0     0     0]
+ [    0 27372     0     0     0     1     0     0     0     0]
+ [    0     1  8241     0     0     0     0     0     0     0]
+ [    0     1     0  1985     0     1     1     0     0     0]
+ [    0     0     0     0    87     1     0     0     0     0]
+ [    0     0     1     7     1  3086     1     2     1     0]
+ [    0     0     0     0     0     0  7802     0     0     0]
+ [    0     0     0     0     0     0     0   147     0     0]
+ [    0     1     0     0     0     4     0     0 32022     0]
+ [    0     0     0     0     0     2     0     0     0  9485]]

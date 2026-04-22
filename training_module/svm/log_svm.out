@@ -1,0 +1,18 @@
+Fitting 1 folds for each of 2 candidates, totalling 2 fits
+[CV 1/1] END classifier__C=1, classifier__gamma=scale, classifier__kernel=rbf;, score=0.999 total time=161.5min
+[CV 1/1] END classifier__C=0.1, classifier__gamma=scale, classifier__kernel=rbf;, score=0.996 total time=371.3min
+Best Parameters: {'classifier__C': 1, 'classifier__gamma': 'scale', 'classifier__kernel': 'rbf'}
+Training Accuracy: 0.9995192083274985, Test Accuracy: 0.9986710101943242, Gap: 0.0008481981331742716
+Training Balanced Accuracy: 0.9995192083274984, Test Balanced Accuracy: 0.9853912731342849, Gap: 0.014127935193213537
+Training F1-score: 0.9995191788017057, Test F1-score: 0.9986726736894507, Gap: 0.000846505112255036
+Confusion Matrix:
+ [[ 1506     0     0     0     0     1     0     0     0     0]
+ [    0 18165     7    12     2     5     4     0     0     2]
+ [    0     0  5541     0     0     0     0     0     0     0]
+ [    0     1     0  1285     0     2     1     0     0     0]
+ [    0     0     0     7    46     0     0     0     0     0]
+ [    1     0     0     3     1  2018     0     0     2     2]
+ [    0     1     0     1     2     1  5203     0     0     6]
+ [    0     0     0     0     0     0     0    84     0     0]
+ [    0     0     4     0     0     4     0     0 21382     0]
+ [    0     0     0     0     2     0     8     0     0  6389]]
